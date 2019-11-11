@@ -3,7 +3,7 @@ Note: This is an early draft. It is known to be incorrekt and incomplet, and has
 ---
 
 ## How to Import Data from Your 3DS SD Card
-Using threeSD, it is very easy to import everything from your 3DS SD card at once - including installed titles, save data, extra data as well as necessary system files.
+threeSD is a tool for your PC which directly decrypts and reads data from your 3DS SD card. Using threeSD, it is very easy to import everything at once - including installed titles, save data, extra data as well as necessary system files.
 
 ### Required tools
 - [Latest version of threeSD](https://github.com/zhaowenlan1779/threeSD/releases/latest)
