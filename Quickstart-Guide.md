@@ -7,7 +7,7 @@ threeSD is a tool for your PC which directly decrypts and reads data from your 3
 
 ### Required tools
 - [Latest version of threeSD](https://github.com/zhaowenlan1779/threeSD/releases/latest)
-- 3DS system with [boot9strap](https://3ds.guide/) and [GodMode9](https://github.com/d0k3/GodMode9/releases/latest)
+- 3DS system with [boot9strap](https://3ds.guide/) and [latest version of GodMode9](https://github.com/d0k3/GodMode9/releases/latest) (older versions may not be able to execute the script properly)
 - SD / microSD card reader (required)
 
 ### Instructions
