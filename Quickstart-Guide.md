@@ -7,15 +7,27 @@ threeSD is a tool for your PC which directly decrypts and reads data from your 3
 
 ### Required tools
 - [Latest version of threeSD](https://github.com/zhaowenlan1779/threeSD/releases/latest)
-- 3DS system with [boot9strap](https://3ds.guide/) and [latest version of GodMode9](https://github.com/d0k3/GodMode9/releases/latest) (older versions may not be able to execute the script properly)
+- 3DS system with CFW installed and [latest version of GodMode9](https://github.com/d0k3/GodMode9/releases/latest) (older versions may not be able to execute the script properly)
 - SD / microSD card reader (required)
 
 ### Instructions
 #### On Your 3DS
 You will need to execute a GodMode9 script to dump a few files that are necessary for threeSD to properly decrypt data on your SD card. Some system files will also be copied so that they can be imported later if necessary.
 
+**For [fastboot3ds](https://github.com/derrekr/fastboot3DS) users:**
+When booting from fastboot3ds, the bootrom is not in the memory. Therefore, GodMode9 cannot directly dump it. You need to use fastboot3ds's menu to dump the bootrom before you proceed.
+1. Hold the HOME button as you turn on your 3DS. This should take you into fastboot3ds menu.
+1. Using the D-Pad and (A) button, go to `Miscellaneous... > Dump bootroms & OTP`.
+1. When finished, press (B) to power off your system.
+
+Your bootroms are dumped to the `3DS` folder on your SD card. threeSD will automatically detect boot9.bin dumped in this way and use it. **NOTE: Before the next version is released, you need to use the dumper script from `master` instead of release archives.**
+
+**For [boot9strap](https://github.com/SciresM/boot9strap) users:** You don't need to do anything special other than the following steps.
+
+**For all users:**
+
 1. Put the SD card in your computer.
-1. Extract the threeSD release archive and copy `dist/threeSDumper.gm9` to the folder `gm9/scripts` on your SD card.
+1. Extract the threeSD release archive and copy `dist/threeSDumper.gm9` to the folder `gm9/scripts` on your SD card. **NOTE: Before the next version is released, fastboot3ds users need to [get the script from `master`](https://github.com/zhaowenlan1779/threeSD/blob/master/dist/threeSDumper.gm9) instead.**
 1. Insert the SD card into your 3DS.
 1. Boot into GodMode9.
 1. Press the HOME button to bring up GodMode9's menu, and use the D-Pad to select `Scripts...`. Press (A) to enter.
