@@ -22,7 +22,7 @@ When booting from fastboot3ds, the bootrom is not in the memory. Therefore, GodM
 1. Using the D-Pad and (A) button, go to `Miscellaneous... > Dump bootroms & OTP`.
 1. When finished, press (B) to power off your system.
 
-Your bootroms are dumped to the `3DS` folder on your SD card. threeSD will automatically detect boot9.bin dumped in this way and use it.
+Your bootroms are dumped to the `3DS` folder on your SD card. You don't need to move or copy them anywhere, threeSD will automatically detect boot9.bin dumped in this way and use it.
 
 **For [boot9strap](https://github.com/SciresM/boot9strap) users:** You don't need to do anything special other than the following steps.
 
