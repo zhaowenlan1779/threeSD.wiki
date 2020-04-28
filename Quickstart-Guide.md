@@ -39,8 +39,15 @@ Your bootroms are dumped to the `3DS` folder on your SD card. You don't need to 
 1. Hold down the Right shoulder button and press (START) to power off your 3DS.
 
 #### On Your PC
-1. Put the SD card in your computer.
-1. Open threeSD. Your SD card should be listed as an auto-detected configuration. If not, recheck if your SD card is properly recognized as a disk and whether the folders `threeSD` and `Nintendo 3DS` exist in your SD card root.
+
+First, put your SD card in your PC.
+
+**If you use [Citra Installer or Flatpak](https://citra-emu.org/download) (Recommended):** Directly open `threeSD.exe` from the release archive.
+
+**If you directly download Citra release ZIPs:** Copy `threeSD.exe` to the same folder as your `citra-qt.exe` and open it from there.
+
+**For all users:**
+1. Your SD card should be listed as an auto-detected configuration. If not, recheck if your SD card is properly recognized as a disk and whether the folders `threeSD` and `Nintendo 3DS` exist in your SD card root.
 1. Press `OK`. Wait for a while until the contents are loaded. You should now see a list of importable contents on your SD card. Select the ones you'd like to import.
     - You can switch between `Title View`, which organizes contents by title name, or `Group View`, which organizes contents by their type.
     - `System Data` and `System Archive` contain important data that may be necessary for your imported games to run. Be sure to include them in your selection.
