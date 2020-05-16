@@ -6,13 +6,13 @@ Note: This is an early draft. It is known to be incorrekt and incomplet, and has
 threeSD is a tool for your PC which directly decrypts and reads data from your 3DS SD card. Using threeSD, it is very easy to import everything at once - including installed titles, save data, extra data as well as necessary system files.
 
 ### Required tools
-- [Latest version of threeSD](https://github.com/zhaowenlan1779/threeSD/releases/latest)
+- [Latest version of threeSD](https://github.com/zhaowenlan1779/threeSD/releases)
 - 3DS system with CFW installed and [latest version of GodMode9](https://github.com/d0k3/GodMode9/releases/latest) (older versions may not be able to execute the script properly)
 - SD / microSD card reader (required)
 
 ### Instructions
 #### On Your 3DS
-You will need to execute a GodMode9 script to dump a few files that are necessary for threeSD to properly decrypt data on your SD card. Some system files will also be copied so that they can be imported later if necessary.
+You will need to execute a GodMode9 script to dump a few files that are necessary for threeSD to properly decrypt data on your SD card. Some system files will also be copied so that they can be imported later if necessary. Please ensure **at least 200MB of free space** on your SD card before you run the script.
 
 Not sure which bootloader you are using? Just skip to the **For all users** part. If anything needs to be done, the script will instruct you to do so.
 
@@ -35,7 +35,7 @@ Your bootroms are dumped to the `3DS` folder on your SD card. You don't need to 
 1. Press the HOME button to bring up GodMode9's menu, and use the D-Pad to select `Scripts...`. Press (A) to enter.
 1. Using the D-Pad, select `threeSDumper` from the scripts list. If you do not see the dumper, recheck if you have done Step 2 correctly.
 1. Press (A) to execute the script. When prompted, press (A) again to confirm.
-1. Wait for a few seconds. When prompted that the files have been dumped, press (A) to exit the script.
+1. Wait for up to a few minutes. When prompted that the files have been dumped, press (A) to exit the script.
 1. Hold down the Right shoulder button and press (START) to power off your 3DS.
 
 #### On Your PC
