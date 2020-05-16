@@ -20,9 +20,9 @@ Simply removes the SD encryption layer. For those who don't know already, every 
 
 ## Save Data Extraction
 
-Extracts files from DISA archives. This can only be used with files within SDMC (aka with SD Encryption layer). Currently, decrypted DISA containers are not supported (because I'm lazy)
+Extracts files from DISA archives.
 
-* Input: `<SDMC>/title/<ID high>/<ID low>/data/00000001.sav`
+* Input: `<SDMC>/title/<ID high>/<ID low>/data/00000001.sav`, or decrypted DISA archives
 * Output: Extracted Save Data
 
 Note that, if you've never started the game, the `sav` file would still be there but would be unformatted, and threeSD would fail to extract it as there's nothing inside really.
