@@ -7,6 +7,8 @@ threeSD is a tool for your PC which directly decrypts and reads data from your 3
 
 ### Required tools
 - [Latest version of threeSD](https://github.com/zhaowenlan1779/threeSD/releases)
+    * Windows, Linux and macOS are supported. Make sure you are downloading the correct build for your operating system.
+    * For Linux builds, you need to install Qt libraries. For example, on Ubuntu, do `sudo apt install libqt5gui5` in terminal.
 - 3DS system with CFW installed and [latest version of GodMode9](https://github.com/d0k3/GodMode9/releases/latest) (older versions may not be able to execute the script properly)
 - SD / microSD card reader (required)
 
@@ -42,9 +44,9 @@ Your bootroms are dumped to the `3DS` folder on your SD card. You don't need to 
 
 First, put your SD card in your PC.
 
-**If you use [Citra Installer or Flatpak](https://citra-emu.org/download) (Recommended):** Directly open `threeSD.exe` from the release archive.
+**If you use [Citra Installer or Flatpak](https://citra-emu.org/download) (Recommended):** Directly open `threeSD` from the release archive.
 
-**If you directly download Citra release ZIPs:** Copy `threeSD.exe` to the same folder as your `citra-qt.exe` and open it from there.
+**If you directly download Citra release ZIPs:** Copy the `threeSD` executable to the same folder as your `citra-qt` executable and open it from there.
 
 **For all users:**
 1. Your SD card should be listed as an auto-detected configuration. If not, recheck if your SD card is properly recognized as a disk and whether the folders `threeSD` and `Nintendo 3DS` exist in your SD card root.
