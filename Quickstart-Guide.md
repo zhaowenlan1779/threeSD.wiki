@@ -7,7 +7,7 @@ threeSD is a tool for your PC which directly decrypts and reads data from your 3
 
 ### Required tools
 - [Latest version of threeSD](https://github.com/zhaowenlan1779/threeSD/releases)
-    * Windows, Linux and macOS are supported. Make sure you are downloading the correct build for your operating system.
+    * Windows, Linux and macOS are supported. Make sure you are downloading the correct build for your OS.
     * For Linux builds, you need to install Qt libraries. For example, on Ubuntu, do `sudo apt install libqt5gui5` in terminal.
 - 3DS system with CFW installed and [latest version of GodMode9](https://github.com/d0k3/GodMode9/releases/latest) (older versions may not be able to execute the script properly)
 - SD / microSD card reader (required)
