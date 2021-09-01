@@ -14,7 +14,7 @@ threeSD is a tool for your PC which directly decrypts and reads data from your 3
 
 ### Instructions
 #### On Your 3DS
-You will need to execute a GodMode9 script to dump a few files that are necessary for threeSD to properly decrypt data on your SD card. Some system files will also be copied so that they can be imported later if necessary. Please make sure you have **at least 500MB of free space** on your SD card before you run the script.
+You will need to execute a GodMode9 script to dump a few files that are necessary for threeSD to properly decrypt data on your SD card. Some system files will also be copied so that they can be imported later if necessary. Please make sure you have **at least 400MB of free space (per NAND if you have set up EmuNANDs)** on your SD card before you run the script.
 
 Not sure which bootloader you are using? Just skip to the **For all users** part. If anything needs to be done, the script will instruct you to do so.
 
